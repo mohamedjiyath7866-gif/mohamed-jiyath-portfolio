@@ -113,6 +113,11 @@ export const profile = {
       "name": "Object Oriented Programming using Python",
       "issuer": "Infosys Springboard",
       "date": "Sept 2024"
+    },
+    {
+      "name": "SEBI Investor Awareness Test",
+      "issuer": "NISM / SEBI - July 23, 2026",
+      "date": ""
     }
   ],
   "projects": [
